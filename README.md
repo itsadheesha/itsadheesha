@@ -1,7 +1,4 @@
-## Hi there 👋
-
-<!--
-**itsad# Hi there, I'm Adheesha Karunarathne 👋
+# Hi there, I'm Adheesha Karunarathne 👋
 
 ### Software Engineering Student | Full-Stack Developer | Freelancer
 
@@ -13,9 +10,10 @@
 
 - 🎓 Software Engineering Undergraduate
 - 💻 Full-Stack Developer & Freelancer
-- 📱 Web and Mobile Application Development
+- 📱 Web & Mobile Application Development
 - 🚀 Currently developing ClipGo
-- 🌱 Passionate about technology, innovation and entrepreneurship
+- 💡 Passionate about technology and innovation
+- 📈 Interested in entrepreneurship and business
 - 🇱🇰 Based in Sri Lanka
 
 ---
@@ -34,25 +32,33 @@
 
 ---
 
-## 🚀 Current Projects
+## 🚀 Featured Projects
 
 ### 📱 ClipGo
 A Flutter-based Android media application currently under development.
 
-### 🌐 Personal Portfolio
-My professional website showcasing my work, services and development journey.
-
-### 💼 Creative Studio
-Web development, software solutions and freelance services.
-
 ### 🏋️ FitSync
 A fitness-focused software application.
 
+### 🌐 Personal Portfolio
+A professional website showcasing my work, services and development journey.
+
 ---
 
-## 📊 GitHub Activity
+## 💼 Adheesha Karunarathne Creative Studio
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=itsadheesha&show_icons=true&theme=tokyonight)
+- Web Development
+- Mobile Application Development
+- Software Solutions
+- Freelance Services
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=itsadheesha&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsadheesha&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -60,21 +66,10 @@ A fitness-focused software application.
 
 [![Website](https://img.shields.io/badge/Personal_Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](http://adheeshakarunarathne.wuaze.com)
 
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itsadheesha)
+
 ---
 
-### Beyond Skills. Beyond Limits. 🚀
+## ✨ Beyond Skills. Beyond Limits.
 
-*Learning. Building. Growing.*
-heesha/itsadheesha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Learning. Building. Growing.* 🚀
