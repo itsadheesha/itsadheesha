@@ -2,10 +2,9 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:2563EB&height=220&section=header&text=Adheesha%20Karunarathne&fontSize=35&fontColor=FFFFFF&animation=fadeIn&desc=Beyond%20Skills.%20Beyond%20Limits.&descAlignY=65"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=450&lines=Software+Engineering+Student;Full-Stack+Developer;Freelancer;Web+%26+Mobile+App+Developer" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=500&lines=Freelancer+%7C+Influencer+%7C+Developer" alt="Typing SVG"/>
 
 </div>
-
 # Hi there, I'm Adheesha Karunarathne 👋
 
 ### Software Engineering Student | Full-Stack Developer | Freelancer
